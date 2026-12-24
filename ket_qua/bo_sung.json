@@ -1,0 +1,51 @@
+{
+ "exact_arl": {
+  "W1": 370.3983473449564,
+  "W1+W2": 225.43840674161385,
+  "W1+W3": 166.0545171305491,
+  "W1+W4": 152.73006533949956,
+  "W1-W4": 91.75077312834902
+ },
+ "simulated_arl": {
+  "runs": 60000,
+  "seed": 2027,
+  "W1": {
+   "arl": 370.3062319782656,
+   "standard_error": 1.5058685225727193,
+   "runs_without_signal": 3
+  },
+  "W1+W2": {
+   "arl": 225.18653333333333,
+   "standard_error": 0.9093440610187428,
+   "runs_without_signal": 0
+  },
+  "W1+W3": {
+   "arl": 166.4358,
+   "standard_error": 0.6668361594811009,
+   "runs_without_signal": 0
+  },
+  "W1+W4": {
+   "arl": 151.61503333333334,
+   "standard_error": 0.6019015642965586,
+   "runs_without_signal": 0
+  },
+  "W1-W4": {
+   "arl": 91.62771666666667,
+   "standard_error": 0.35769384410583355,
+   "runs_without_signal": 0
+  }
+ },
+ "phase1_normal": {
+  "runs": 20000,
+  "x_outside_pct": 12.479999999999999,
+  "r_outside_pct": 18.245,
+  "x_or_r_outside_pct": 28.355000000000004,
+  "at_least_one_of_3_machines_pct": 63.22457833388749,
+  "pp_over_cp_percentiles_5_50_95": [
+   0.9535184128566955,
+   1.0017248496826938,
+   1.0450407607300491
+  ],
+  "pp_over_cp_at_most_0.93_pct": 0.775
+ }
+}
