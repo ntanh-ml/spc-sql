@@ -1,6 +1,6 @@
 # SPC + SQL：瓶蓋直徑的 X̄–R 管制圖
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![tests](https://github.com/ntanh-ml/spc-sql/actions/workflows/tests.yml/badge.svg)](https://github.com/ntanh-ml/spc-sql/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **繁體中文** · [English](#english)
 
